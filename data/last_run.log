@@ -1,10 +1,10 @@
-23:12:53 Read 51 page(s) of channel comment threads, 5276 comments in window.
-23:12:53 194 new comments, 16 might contain a username.
-23:12:53 Finding usernames with Claude Haiku.
-23:12:53 Anthropic API error 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chv9viciECvMGgzkXx8Af"}
-23:12:53 Claude isn't usable, switching to Gemini.
-23:12:54 Gemini gemini-3.5-flash-lite answered in 1s.
-23:12:54 Checked 16/16 likely comments for usernames.
-23:12:54 0 usernames found this run.
-23:12:54 Picked 0 today (0/20). 0 still unpicked.
-23:12:54 Not enough unpicked usernames left. Run the workflow with reset to start over.
+22:51:41 Read 54 page(s) of channel comment threads, 5564 comments in window.
+22:51:41 304 new comments, 22 might contain a username.
+22:51:41 Finding usernames with Claude Haiku.
+22:51:41 Anthropic API error 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chx27t1eGGwiMpPwy7kz2"}
+22:51:41 Claude isn't usable, switching to Gemini.
+22:51:42 Gemini gemini-3.5-flash-lite answered in 0s.
+22:51:42 Checked 22/22 likely comments for usernames.
+22:51:42 0 usernames found this run.
+22:51:42 Picked 0 today (0/20). 0 still unpicked.
+22:51:42 Not enough unpicked usernames left. Run the workflow with reset to start over.
